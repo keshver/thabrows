@@ -1,0 +1,22 @@
+:root{
+    --verde-sálvia: #879681;
+    --verde-pastel: #c7ceb5;
+    --rose: #DDB9B5;
+    --bege: #E9D5C7;
+    --off-white: #F8F0E9;
+    --marrom: #4A2C1D;
+}
+
+body {
+    background-color: var(--off-white);
+    color: var(--marrom);
+    font-family: "Poppins" , sans-serif;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+}
+
+h1,h2,h3 {
+    color: var(--verde-sálvia);
+    font-family: "Marcellus" , serif;
+}
