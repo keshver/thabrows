@@ -34,3 +34,28 @@ h1,h2,h3 {
 .botao:hover{
     background-color: var(--verde-pastel);
 }
+
+header,
+section,
+footer{
+    padding: 40px 20px;
+}
+
+section{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+li {
+    background-color: var(--bege);
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 12px;
+}
