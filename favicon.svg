@@ -1,5 +1,5 @@
 <svg xmlns= "http://www.w3.org/2000/svg" viewBox= "0 0 64 64">
 <circle cx="32" cy="32" r="32" fill="#879681" />
-<text x="28" y="45" font-family: "Georgia, serif" font-size="40"  fill="#f8f0e9" text-anchor="middle">t</text>
+<text x="28" y="45" font-family= "Georgia, serif" font-size="40"  fill="#f8f0e9" text-anchor="middle">t</text>
 <circle cx="44" cy="42" r="4" fill="#DDB9B5"/>
 </svg>
