@@ -92,3 +92,10 @@ figure:active {
 nav a[href="#resultados"] {
     display: none;
 }
+.mapa {
+    width: 100%;
+    max-width: 600px;
+    height: 250px;
+    border: 0;
+    border-radius: 12px;
+}
