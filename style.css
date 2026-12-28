@@ -81,3 +81,18 @@ figure img{
     height: auto;
     border-radius: 8px;
 }
+
+html{
+    scroll-behavior: smooth;
+}
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+nav a{
+    color: var(--marrom);
+    text-decoration: none;
+}
