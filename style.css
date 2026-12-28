@@ -119,3 +119,8 @@ nav a[href="#resultados"] {
 #procedimentos li:last-child:nth-child(odd) {
     grid-column: 1 / -1;
 }
+.botao {
+    box-sizing: border-box;
+    min-width: 230px;
+    text-align: center;
+}
