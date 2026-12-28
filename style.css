@@ -96,3 +96,17 @@ nav a{
     color: var(--marrom);
     text-decoration: none;
 }
+
+.redes a{
+    display: inline-block;
+    font-size: 28px;
+    transition: transform 0.35;
+}
+.botao {
+    transition: transform 0.35, background-color 0.3s;
+}
+
+.botao:hover,
+.redes a:hover{
+    transform: translateY(-4px) scale(1.05);
+}
