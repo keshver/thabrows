@@ -1,27 +1,41 @@
-:root{
-    --verde-sálvia: #879681;
-    --verde-pastel: #c7ceb5;
+:root {
+    --verde-salvia: #879681;
+    --verde-pastel: #C7CEB5;
     --rose: #DDB9B5;
     --bege: #E9D5C7;
     --off-white: #F8F0E9;
     --marrom: #4A2C1D;
 }
 
+html { scroll-behavior: smooth; }
+
 body {
+    margin: 0;
     background-color: var(--off-white);
     color: var(--marrom);
-    font-family: "Poppins" , sans-serif;
+    font-family: "Poppins", sans-serif;
     line-height: 1.6;
     text-align: center;
-    margin: 0;
 }
 
-h1,h2,h3 {
-    color: var(--verde-sálvia);
-    font-family: "Marcellus" , serif;
+h1, h2, h3 {
+    color: var(--verde-salvia);
+    font-family: "Marcellus", serif;
 }
 
-.botao{
+header, section, footer { padding: 40px 20px; }
+section { max-width: 800px; margin: 0 auto; }
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+nav a { color: var(--marrom); text-decoration: none; }
+
+.botao {
     display: inline-block;
     margin: 8px;
     padding: 12px 28px;
@@ -30,83 +44,32 @@ h1,h2,h3 {
     border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
 }
-.botao:hover{
-    background-color: var(--verde-pastel);
-}
+.botao:hover { background-color: var(--verde-pastel); }
 
-header,
-section,
-footer{
-    padding: 40px 20px;
-}
+ul { list-style: none; padding: 0; max-width: 400px; margin: 0 auto; }
+li { background-color: var(--bege); margin-bottom: 10px; padding: 12px; border-radius: 12px; }
 
-section{
-    max-width: 800px;
-    margin: 0 auto;
-}
-
-ul{
-    list-style: none;
-    padding: 0;
-    max-width: 400px;
-    margin: 0 auto;
-}
-
-li {
-    background-color: var(--bege);
-    margin-bottom: 10px;
-    padding: 12px;
-    border-radius: 12px;
-}
-
+/* Galeria */
 #resultados {
     display: grid;
-    grid-template-columns: repeat (auto-fit minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 16px;
 }
+#resultados h2 { grid-column: 1 / -1; }
+figure { margin: 0; padding: 16px; background-color: var(--bege); border-radius: 12px; }
+figure img { width: 100%; height: auto; border-radius: 8px; }
 
-#resultados h2{
-    grid-column: 1 / - 1 ;
-}
+/* Rodapé */
+footer { background-color: var(--verde-pastel); }
+footer h2 { color: var(--marrom); }
 
-figure {
-    margin: 0;
-    padding: 16px;
-    background-color: var(--bege);
-    border-radius: 12px;
-}
-figure img{
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-}
-
-html{
-    scroll-behavior: smooth;
-}
-nav{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 16px;
-    margin-bottom: 24px;
-}
-nav a{
+.redes { display: flex; justify-content: center; gap: 24px; }
+.redes a {
     color: var(--marrom);
-    text-decoration: none;
-}
-
-.redes a{
-    display: inline-block;
     font-size: 28px;
-    transition: transform 0.35;
-}
-.botao {
-    transition: transform 0.35, background-color 0.3s;
+    transition: transform 0.3s;
 }
 
-.botao:hover,
-.redes a:hover{
-    transform: translateY(-4px) scale(1.05);
-}
+.botao:hover, .redes a:hover { transform: translateY(-4px) scale(1.05); }
