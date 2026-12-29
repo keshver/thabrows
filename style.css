@@ -137,3 +137,30 @@ header img {
     max-width: 100%;
     height: auto;
 }
+header img {
+    filter: brightness(0.85);
+}
+header nav {
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto 32px;
+    padding: 6px;
+    gap: 4px;
+    border: 1px solid var(--rose);
+    border-radius: 30px;
+}
+
+header nav a {
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+    background-color: var(--bege);
+}
