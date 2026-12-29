@@ -124,3 +124,16 @@ nav a[href="#resultados"] {
     min-width: 230px;
     text-align: center;
 }
+footer iframe {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 280px;
+    margin: 16px auto;
+    border: 0;
+    border-radius: 12px;
+}
+header img {
+    max-width: 100%;
+    height: auto;
+}
