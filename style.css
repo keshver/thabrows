@@ -164,3 +164,11 @@ header nav a:hover,
 header nav a:focus-visible {
     background-color: var(--bege);
 }
+header nav {
+    background-color: var(--bege);
+}
+
+header nav a:hover,
+header nav a:active {
+    background-color: var(--off-white);
+}
