@@ -65,3 +65,33 @@ h1 {
 }
 /* Apagar quando o PDF estiver pronto */
 .atalhos a[href="procedimentos.pdf"] { display: none; }
+/* Voltar para 1fr 1fr quando o PDF estiver pronto */
+.atalhos {
+    grid-template-columns: 1fr;
+}
+
+@media (max-width: 699px) {
+    .topo {
+        text-align: center;
+    }
+
+    .logo {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .retrato {
+        width: 220px;
+        height: 260px;
+        margin: 0 auto;
+    }
+
+    .sobre {
+        text-align: center;
+    }
+
+    .avaliacao {
+        justify-content: center;
+        text-align: center;
+    }
+}
