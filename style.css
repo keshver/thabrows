@@ -63,3 +63,5 @@ h1 {
     font-size: clamp(2rem, 4.5vw, 3rem);
     text-wrap: balance;
 }
+/* Apagar quando o PDF estiver pronto */
+.atalhos a[href="procedimentos.pdf"] { display: none; }
